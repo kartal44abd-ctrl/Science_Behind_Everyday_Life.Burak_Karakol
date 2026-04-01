@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color Perception Project</title>
+    <style>
+        /* GENEL TASARIM AYARLARI */
+        body {
+            background-color: #0a0e14;
+            color: #ffffff;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        /* RGB ANİMASYONLU BAŞLIKLAR */
+        @keyframes rgbText {
+            0% { color: #ff0000; text-shadow: 0 0 15px #ff0000; }
+            33% { color: #00ff00; text-shadow: 0 0 15px #00ff00; }
+            66% { color: #0000ff; text-shadow: 0 0 15px #0000ff; }
+            100% { color: #ff0000; text-shadow: 0 0 15px #ff0000; }
+        }
+
+        .main-header {
+            font-size: 2.5rem;
+            font-weight: 800;
+            text-align: center;
+            animation: rgbText 5s infinite linear;
+            margin-bottom: 30px;
+            text-transform: uppercase;
+        }
+
+        .credits {
+            font-size: 1.8rem;
+            font-weight: bold;
+            animation: rgbText 5s infinite linear;
+            margin-top: 50px;
+            margin-bottom: 20px;
+            border-top: 2px solid #32cd32;
+            padding-top: 20px;
+            width: 80%;
+            text-align: center;
+        }
+
+        /* ANA BÖLÜM KONTEYNERI */
+        .section-box {
+            background-color: #161b22;
+            border: 1px solid #30363d;
+            border-radius: 12px;
+            width: 95%;
+            max-width: 1100px;
+            margin-bottom: 30px;
+            padding: 25px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+        }
+
+        .section-title {
+            color: #00bfff;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            border-left: 4px solid #32cd32;
+            padding-left: 15px;
+            margin-bottom: 20px;
+            font-size: 1.2rem;
+        }
+
+        /* GRID YAPISI */
+        .data-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .student-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+            gap: 15px;
+        }
+
+        .data-card, .student-item {
+            background: rgba(255, 255, 255, 0.02);
+            border: 1px solid #444;
+            padding: 15px;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+
+        .data-card { border: 1px dashed #32cd32; }
+
+        .student-item:hover {
+            border-color: #00ffcc;
+            box-shadow: 0 0 10px #00ffcc;
+            transform: translateY(-3px);
+        }
+
+        .data-name {
+            color: #ffaa00;
+            font-weight: bold;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+            display: block;
+            border-bottom: 1px solid #444;
+        }
+        
+        .data-text { font-size: 0.9rem; line-height: 1.5; color: #bbb; }
+    </style>
+</head>
+<body>
+
+    <h1 class="main-header">"Why does popcorn pop when it gets hot?"</h1>
+
+    <div class="section-box">
+        <div class="section-title">OUR STUDENTS</div>
+        <div class="student-grid">
+            <div class="student-item">1. EYMEN EREN ENESLER</div>
+            <div class="student-item">2. UMUT ENESLER</div>
+            <div class="student-item">3. DURU AÇIKEL</div>
+            <div class="student-item">4. HANDAN GÖÇMEN</div>
+            <div class="student-item">5. DİLVİN ÇAPAR</div>
+            <div class="student-item">6. AHSEN DEMİR</div>
+            <div class="student-item">7. MUSAB KESİM</div>
+            <div class="student-item">8. ÖZLEM SAL</div>
+            <div class="student-item">9. M. OZAN SAL</div>
+            <div class="student-item">10. Cemresu PMTAL</div>
+            <div class="student-item">11. Egehan KAFL</div>
+            <div class="student-item">12. Enes KAFL</div>
+            <div class="student-item">13. Mikail KAFL</div>
+            <div class="student-item">14. SAİD ENESLER</div>
+            <div class="student-item">15. Ismael Blanca</div>
+            <div class="student-item">16. Carolina Canales</div>
+            <div class="student-item">17. Daniel Casanova</div>
+            <div class="student-item">18. Melisa Asanova</div>
+            <div class="student-item">19. Pedro Javier Garcelán</div>
+            <div class="student-item">20. Neda Velianova</div>
+        </div>
+    </div>
+
+    <div class="section-box">
+        <div class="section-title">TEAM ROLES</div>
+        <div style="color: #e0e0e0; font-style: italic; line-height: 1.8;">
+            <strong style="color: #32cd32;">1. OBSERVATION:</strong> UMUT ENESLER, Carolina Canales, Cemresu PMTAL, OZAN SAL, Daniel Casanova, SAİD ENESLER, Mikail KAFL, Pedro Javier Garcelán, Enes KAFL<br>
+            <strong style="color: #32cd32;">2. WHAT PEOPLE THINK? WHAT SCIENCE SAYS?:</strong> EYMEN EREN ENESLER, Neda Veljanova, DURU AÇIKEL, AHSEN DEMİR<br>
+            <strong style="color: #32cd32;">3. SIMPLE SCIENTIFIC EXPLANATIONS:</strong> Melisa Asanova, Egehan KAFL, DİLVİN ÇAPAR, Ismael Blanca<br>
+            <strong style="color: #32cd32;">4. DAILY LIFE CONNECTION:</strong> MUSAB KESİM, HANDAN GÖÇMEN, ÖZLEM SAL
+        </div>
+    </div>
+
+    <div class="section-box">
+        <div class="section-title">3. OBSERVATION DATA</div>
+        <div class="data-container">
+            <div class="data-card"><span class="data-name">OZAN SAL</span><p class="data-text">In my country, we love making popcorn at home...</p></div>
+            <div class="data-card"><span class="data-name">CAROLINA CANALES</span><p class="data-text">In my country we typically ate poocorn when watching football...</p></div>
+            <div class="data-card"><span class="data-name">DANIEL CASANOVA</span><p class="data-text">In Spain, there’s no such thing as a "manta y peli" afternoon...</p></div>
+            <div class="data-card"><span class="data-name">AHSEN DEMİR</span><p class="data-text">I did a short interview with my friends to find out people's opinions...</p></div>
+            <div class="data-card"><span class="data-name">SAİD ENESLER</span><p class="data-text">In Turkey, popcorn is more than just a snack...</p></div>
+            <div class="data-card"><span class="data-name">UMUT AĞZIKÜÇÜK</span><p class="data-text">In my country, popcorn is a very popular snack...</p></div>
+        </div>
+    </div>
+
+    <div class="section-box">
+        <div class="section-title">4. WHAT PEOPLE THINK WHAT SCIENCE SAYS</div>
+        <div class="data-container">
+            <div class="data-card"><span class="data-name">DURU AÇIKEL</span><p class="data-text">Most people see popcorn as the essential movie snack...</p></div>
+            <div class="data-card"><span class="data-name">EREN ENESLER</span><p class="data-text">Many people think popcorn pops simply because it gets very hot...</p></div>
+            <div class="data-card"><span class="data-name">NEDA VELJANOVA</span><p class="data-text">I did a quick survey among my classmates and they think that popcorn pops...</p></div>
+            <div class="data-card"><span class="data-name">EYMEN EREN ENESLER</span><p class="data-text">Many people think popcorn is unhealthy junk food...</p></div>
+        </div>
+    </div>
+
+    <div class="section-box">
+        <div class="section-title">5. SIMPLE SCIENTIFIC EXPLANATIONS</div>
+        <div class="data-container">
+            <div class="data-card"><span class="data-name">MELISA ASANOVA</span><p class="data-text">Popcorn pops because heat turns the water inside the kernel into pressurized steam...</p></div>
+            <div class="data-card"><span class="data-name">DİLVİN ÇAPAR</span><p class="data-text">Popcorn kernels contain a small amount of water. When heated, it turns into steam...</p></div>
+            <div class="data-card"><span class="data-name">ISMAEL BLANCA</span><p class="data-text">Corn pops when heated because there is water trapped inside the kernel...</p></div>
+            <div class="data-card"><span class="data-name">ESMA / ENESLER</span><p class="data-text">The water droplet inside the corn kernel turns into steam when heated...</p></div>
+        </div>
+    </div>
+
+    <div class="section-box">
+        <div class="section-title">6. DAILY LIFE CONNECTION</div>
+        <div class="data-container">
+            <div class="data-card">
+                <span class="data-name">ÖZLEM SAL</span>
+                <p class="data-text">Scientifically, popcorn pops because the water inside turns into steam. Knowing this helps us understand how to cook popcorn properly. It has become a big industry today, especially in movie theaters and food business.</p>
+            </div>
+            <div class="data-card">
+                <span class="data-name">HANDAN GÖÇMEN</span>
+                <p class="data-text">The transformation is a perfect example of thermodynamics. This process highlights how scientific principles aren't just in textbooks; they happen right in your kitchen as miniature explosions of physics.</p>
+            </div>
+            <div class="data-card">
+                <span class="data-name">MUSAB KESİM</span>
+                <p class="data-text">Understanding this process helps in daily life. If heat is too low, it won't pop. Simple scientific facts have become an important part of everyday life and the global food industry.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="credits">
+        By Abdurrahman Kartal and Mikail Keleş
+    </div>
+
+</body>
+</html>
